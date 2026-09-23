@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9a59feec32c057e92b977947",
+  "owner": "ccbmykayw",
+  "repo": "page-e2a2e3430dd1d49fa1ca1af1",
+  "title": "速腾云(Sutengyun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e2a2e3430dd1d49fa1ca1af1",
+      "a": "速腾云(Sutengyun)",
+      "b": "2027最新官网",
+      "entity": "速腾云(Sutengyun)",
+      "brand": "速腾云(Sutengyun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f8229cf8defb1177cdaa2df1da8a4842b43e645230f31305b10f837a46822680",
+      "content": {
+        "primary_entity": "速腾云(Sutengyun)",
+        "keyword1": "速腾云(Sutengyun)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、iOS、Android、路由器等设备按需选择客户端。",
+          "AI_CLIENTS_TITLE": "客户端与设备选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，再按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连上速腾云",
+          "AI_DESCRIPTION": "，速腾云提供基础版、旗舰版和团队版三档订阅，月付价格分别为 ¥15、¥35 和 ¥85，按年付则仅需 ¥150、¥350 和 ¥850。基础版适合单人轻度使用，旗舰版适合需要流媒体与游戏加速的用户，团队版面向多设备或企业环境。",
+          "AI_FEATURES_INTRO": "围绕流量、设备数与线路质量，速腾云把套餐差异做得清晰。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，可定制路由并享专属客户经理。",
+          "AI_FEATURE_TITLE_1": "入门轻量",
+          "AI_FEATURE_TITLE_2": "均衡进阶",
+          "AI_FEATURE_TITLE_3": "多设备协作",
+          "AI_GUIDE_INTRO": "选服务、看适配、配订阅，三步完成速腾云使用准备。",
+          "AI_GUIDE_TITLE": "使用引导",
+          "AI_HERO_INTRO": "速腾云提供多档订阅方案，覆盖单人轻量使用到团队多设备场景。按流量和设备数挑选套餐，再依客户端文档配置订阅，即可在常用设备上使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备在线",
+          "AI_HIGHLIGHT_3": "IPLC 专线与全节点流媒体解锁",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别 ¥150、¥350、¥850，可按流量与设备数对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量、同时在线设备数和是否需要游戏或流媒体加速，挑选基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量与流量上限，确认自己的常用客户端在支持范围内。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅信息，完成配置后即可在设备上使用所选套餐。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "速腾云订阅选择",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备。个人日常选基础版，多设备或看流媒体选旗舰版，团队办公选团队版。",
+          "AI_FAQ_ANSWER_2": "支持多种桌面与移动客户端，具体适配版本请在对应客户端说明中查看。按设备系统选择安装包，再用订阅链接导入即可。",
+          "AI_FAQ_ANSWER_3": "大部分情况下购买后立即生效，订阅链接在会员中心生成。若遇到节点延迟，可切换同一套餐内其他节点，或联系工单协助排查。",
+          "AI_FAQ_ANSWER_4": "可以。团队版支持企业定制路由，并提供专属客户经理对接，适合有固定办公网络需求的团队。",
+          "AI_FAQ_ANSWER_5": "按年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。若短期使用可先选月付，确认线路质量后再转年付。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐流量和设备数量怎么选？",
+          "AI_FAQ_QUESTION_2": "支持哪些设备客户端？",
+          "AI_FAQ_QUESTION_3": "购买后多久可以用？",
+          "AI_FAQ_QUESTION_4": "团队版能否定制路由？",
+          "AI_FAQ_QUESTION_5": "按年付和月付有什么区别？",
+          "AI_FAQ_TITLE": "常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "miaoyunjsq.com",
+    "host": "miaoyunjsq.com"
+  },
+  "file_hashes": {
+    "index.html": "1ff17a4b93b70e9622c542a2d07e6230e4e815d12b1695c6db4a9f0eb0fe5035",
+    "sitemap.xml": "2106666d5281655647caf97b4525ca1b750e9b4128d2a3d1b1a4aca3bce833e0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b2fb62e84df0ec04c3410a809846f0817763027b3b5502f4c9bab9232279cc15",
+    "robots.txt": "880a3238b70d01fbf5a96eb2c327d3158541b24231e1a52426354532519ac1fd",
+    "b3d6a50ef8bd149e1d1046beb953f518.txt": "96b1a76b7c80f96551d0e652292b44c0121b0e164d84f66ff1bb09974a25cc61"
+  },
+  "revision": "22b906bbd3b5387099707d02c2de3ecc0c2f15a1414112fc5e1449e769c459db"
+}
